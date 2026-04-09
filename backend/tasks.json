@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Plan weekly goals",
+    "completed": false,
+    "priority": "high",
+    "category": "Planning",
+    "notes": "Break goals into smaller daily tasks before Friday.",
+    "dueDate": "2026-04-10T12:00:00.000Z",
+    "pinned": true,
+    "archived": false,
+    "completedAt": "",
+    "createdAt": "2026-04-09T12:00:00.000Z",
+    "updatedAt": "2026-04-09T12:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Finish UI review",
+    "completed": true,
+    "priority": "medium",
+    "category": "Work",
+    "notes": "Share final notes with the team after lunch.",
+    "dueDate": "",
+    "pinned": false,
+    "archived": false,
+    "completedAt": "2026-04-09T12:00:00.000Z",
+    "createdAt": "2026-04-09T12:00:00.000Z",
+    "updatedAt": "2026-04-09T12:00:00.000Z"
+  }
+]
